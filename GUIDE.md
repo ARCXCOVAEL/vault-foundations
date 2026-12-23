@@ -1,6 +1,6 @@
 # Vault Foundations guide
 
-Version 1.1.4. Review the included license and the linked policies before starting a trial or buying full access.
+Version 1.1.5 supports Obsidian 1.16.2 on Windows desktop. When creating a vault by copying plugins and settings, review exclusion rules, navigation paths and automatic upkeep before enabling Vault Foundations. Review the included license and the linked policies before starting a trial or buying full access.
 
 Open this guide in Obsidian from **Settings → Vault Foundations → Open guide**, or run **Vault Foundations: Open guide** in the command palette. The guide is included locally and does not require trial or paid access.
 
@@ -14,7 +14,7 @@ Bring development documentation, project decisions and AI-assisted work into an 
 
 Use Obsidian as a live window into the documentation in your repository. Keep a contents note and the native graph open while you or your agents add notes, create folders, move documents and update links, so you can see the project take shape.
 
-Obsidian displays changes to included vault files. With **Vault Foundations Full navigation enabled**, configured folder tables of contents, the root index and optional Home navigation refresh automatically as eligible files are added, moved or removed. Their real Markdown links let the native graph and optional Graph Views Structure view grow with your project. You do not need to reopen the vault for each update.
+Obsidian displays changes to included vault files. With **Vault Foundations Full navigation enabled**, configured folder tables of contents, the root index and optional Home navigation refresh automatically as eligible files are added, moved or removed. Their real Markdown links let the native graph grow with your project. You do not need to reopen the vault for each update.
 
 Updates are batched rather than guaranteed to appear instantly. Native file detection and indexing affect visibility; a 60-second catch-up pass covers missed events while Obsidian is open, and reopening catches up later. Only included, eligible content participates: the graph follows notes and links and does not automatically turn every code file or filesystem folder into a node. Free keeps native note viewing and existing generated links available; automatic navigation upkeep requires active Full access.
 
@@ -22,7 +22,7 @@ To try this with one small project:
 
 1. Use a vault containing the repository documentation you want to view. Preserve your repository layout and review exclusions for source-control internals, dependencies, build outputs and caches.
 2. Preview Vault Foundations navigation, then enable Full upkeep only for the intended folders and output locations. Keep independent backups and use one folder-index writer.
-3. Open the configured contents/index note beside the native graph. For optional Graph Views Structure, choose that note as the root.
+3. Open the configured contents or index note beside the native graph.
 4. Have your assistant create one ordinary Markdown note in an included project folder. Watch its link appear in the maintained contents note after the update pass and in the graph after native indexing. You can then edit, move or remove the test note through your normal workflow and observe the corresponding updates.
 
 These updates run while Obsidian is open; the plugin does not monitor a closed vault as a separate background service.
@@ -30,7 +30,7 @@ These updates run while Obsidian is open; the plugin does not monitor a closed v
 - **Keep the reasoning with the work.** Connect architecture notes, decisions, tasks and runbooks to the projects they explain. Find the reason behind a change alongside the material you are developing.
 - **Give your preferred AI useful context.** With approved file or app access, your assistant can work with project notes and repositories, help explain settings, and leave clear handoffs for the next session.
 - **Make busy repositories easier to navigate.** Choose exclusions for dependency folders, build outputs and caches. Preview folder links, then use Full navigation upkeep to keep configured indexes current as eligible files move.
-- **Explore the connections that matter.** Use native links and backlinks, plus optional Graph Views: Overview for the wider vault, Focused Writing around selected notes, and Structure from your project contents note.
+- **Explore project connections.** Follow native links and backlinks from the project index.
 
 When bulky repos or duplicate-looking nodes appear, check their full paths before cleaning up. Same-named notes, worktrees, clones and cross-links can be legitimate. Start with targeted exclusions and focused views; review changes and backups before moving or deleting anything.
 
@@ -41,7 +41,7 @@ Your AI needs access you deliberately provide through its own file or app tools.
 Give your assistant the vault/repository locations you want it to work with, and grant the intended access in that assistant’s permission controls. Then paste this prompt:
 
 ```text
-Help me connect my Obsidian vault, development repositories and AI workspace using base Obsidian, Vault Foundations and optional Graph Views.
+Help me connect my Obsidian vault, development repositories and AI workspace using Obsidian and Vault Foundations.
 
 Start by identifying the vault and repository locations I approve, my Obsidian/plugin versions, existing project instructions and the tools you can actually use. Ask only for missing paths or permissions. Check current compatibility and Free/Full access before proposing settings.
 
@@ -49,7 +49,7 @@ Build on my current layout. Keep source code authoritative in its repository and
 
 Help configure deliberate exclusions for observed dependency folders, source-control internals, build outputs, caches and irrelevant clones/worktrees. Keep authored documentation and important project files accessible. Check Git ignore rules and Obsidian/Vault Foundations exclusions separately; one does not configure the other.
 
-Use Vault Foundations' preview before enabling Full folder-navigation upkeep. Let it own its generated sections and preserve handwritten content outside those markers. Do not run a second folder-index writer. Help me use Obsidian search, links and backlinks, then Graph Views' Overview, Focused Writing and Structure views around a useful project contents note.
+Use Vault Foundations' preview before enabling Full folder-navigation upkeep. Let it own its generated sections and preserve handwritten content outside those markers. Do not run a second folder-index writer. Help me use Obsidian search, links and backlinks.
 
 With my approved tools, help read and update project notes, investigate code, explain plugin settings and leave concise decisions and next steps as work progresses. Use supported app controls when available; otherwise give precise manual steps. Do not invent plugin APIs or claim to control an app you cannot access.
 
@@ -73,19 +73,6 @@ Folder notes contain links to original eligible documents. Exact folder spelling
 Write personal descriptions outside generated comment markers. Those annotations are preserved. Text inside managed markers is regenerated. Original folder moves and case-only/nested renames follow local directory identity on the verified Windows hosts. Renaming an application/compiler's fixed runtime path may still require that application's own configuration migration.
 
 Native file events schedule short batched updates. A 60-second catch-up pass covers missed events while the application is open; reopening catches up later. This is not a Windows service, an always-running Python process or a full-drive ping. Native notification/indexing delays also affect visibility.
-
-## Recommended paired setup: Graph Views
-
-We recommend pairing Vault Foundations with [Graph Views](https://community.obsidian.md/plugins/graph-views) for a more useful visual workspace. Vault Foundations maintains the links; Graph Views gives you ways to explore them without creating a second graph or copying your notes.
-
-1. In Vault Foundations, configure exclusions and preview optional folder-note navigation. Enable upkeep when the proposed links and output locations match your intended vault layout.
-2. On a verified compatible desktop version, open **Settings → Community plugins → Browse**, search for **Graph Views** by **ARCXCOVAEL LLC**, then install and enable it. Enable the core **Graph view** plugin if necessary. Installation is your choice; Vault Foundations does not install it for you.
-3. Open the native global Graph view. Choose **Overview** to explore the admitted vault. For **Focused Writing**, choose the notes you want to work around and their incoming/outgoing connections. For **Structure**, choose your own contents note or the configured folder/root index as the root; it follows the actual links, with shared branches and cross-links retained. Use branch folding and saved node positions to make that view easier to work with.
-4. Keep linking and editing your original notes normally. Folder-index upkeep follows eligible creates, moves and renames while full navigation access is active. Your own contents note remains yours to curate. Switch back to Overview whenever you want the wider vault view.
-
-Expected result: one native web of real notes and links, with a broad overview or a more deliberate writing/contents view. Structure reflects the links in its chosen root note; it does not automatically turn every filesystem folder into a node. Folder notes supply those links only where you configure them. Graph Views does not create or maintain folder notes.
-
-The current Graph Views public beta is verified only on Windows desktop 1.14.4 and 1.14.5; check its own compatibility before updating either plugin or the host. It is optional and free under MPL-2.0, with a separate installation and license. Disabling it restores the ordinary native graph and does not remove notes or folder links. A Vault Foundations trial expiry does not disable Graph Views; automatic navigation upkeep follows Vault Foundations' access rules, while existing notes and links remain available. Large graphs can still be expensive; no fixed performance improvement is promised.
 
 ## Connect an account
 
@@ -127,9 +114,9 @@ Before updating, close the application normally and preserve the previous packag
 
 Contact **support@arcxcovael.com** for support/privacy requests. Read the [Privacy](https://license.arcxcovael.com/privacy), [Support](https://license.arcxcovael.com/support) and [Sales](https://license.arcxcovael.com/refunds) policies. Send a concise symptom and secret-free status summary first. Do not send passwords, activation codes, signed proofs, encrypted credential files or vault contents as routine support evidence.
 
-## Native graph recall and pause — candidate revision
+## Native graph recall and pause
 
-Vault Foundations can retain one eligible native graph while you open a note in the same tab. Back and Forward can return to that graph with its view, filters, selection, viewport and displayed node positions preserved. Live-mode recall does not require manually pausing first. Graph Views is an optional presentation companion; the acceleration belongs to Vault Foundations.
+Vault Foundations can retain one eligible native graph while you open a note in the same tab. Back and Forward can return to that graph with its view, filters, selection, viewport and displayed node positions preserved. Live-mode recall does not require manually pausing first.
 
 Retention is bounded. Resource pressure, closing the tab, a visibility-policy change or an incompatible host/visualization version can release a retained graph. Another graph can replace it. Native navigation then creates a fresh graph. Changed contents or visualization settings require a fresh result after return.
 
@@ -137,4 +124,4 @@ Use **Graph live · Pause** to hold automatic graph content and layout updates. 
 
 Queries, note editing, indexing and folder table-of-contents upkeep continue. Pause does not suspend the whole application or promise zero worker CPU. Visibility-policy changes end pause so newly excluded content is not retained in the held display. These graph protections remain separate from paid automatic folder-note upkeep.
 
-**Private candidate status:** live verification is pending, including ordinary Back/Forward at Structure depth 10 and the other supported views/depths. A successful package build or source test is not proof of navigation speed or display acceptance. This revision is not approved for installation or release yet.
+On Windows with Obsidian 1.16.2, a paused native graph retained its camera and node positions after opening a note and navigating back in the same tab. Larger vaults and different layouts may behave differently.
