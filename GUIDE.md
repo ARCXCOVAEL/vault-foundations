@@ -1,6 +1,6 @@
 # Vault Foundations guide
 
-Version 1.1.6 supports Obsidian 1.16.2 on Windows desktop. When creating a vault by copying plugins and settings, review exclusion rules, navigation paths and automatic upkeep before enabling Vault Foundations. Review the included license and the linked policies before starting a trial or buying full access.
+Version 1.1.7 supports Obsidian 1.16.2 on Windows desktop. When creating a vault by copying plugins and settings, review exclusion rules, navigation paths and automatic upkeep before enabling Vault Foundations. Review the included license and the linked policies before starting a trial or buying full access.
 
 Open this guide in Obsidian from **Settings → Vault Foundations → Open guide**, or run **Vault Foundations: Open guide** in the command palette. The guide is included locally and does not require trial or paid access.
 
@@ -125,3 +125,7 @@ Use **Graph live · Pause** to hold automatic graph content and layout updates. 
 Queries, note editing, indexing and folder table-of-contents upkeep continue. Pause does not suspend the whole application or promise zero worker CPU. Visibility-policy changes end pause so newly excluded content is not retained in the held display. These graph protections remain separate from paid automatic folder-note upkeep.
 
 On Windows with Obsidian 1.16.2, a paused native graph retained its camera and node positions after opening a note and navigating back in the same tab. Larger vaults and different layouts may behave differently.
+
+## Startup and cleanup
+
+Progress in status.json distinguishes discovery, stale metadata cleanup and catch-up. Loaded counts are snapshots taken at layout and after reconciliation. Changing unrelated Obsidian preferences does not restart a scan. A changed exclusion takes effect for new discovery while the catch-up pass waits for the workspace. Large vaults can still take time to open, especially after opening with community plugins disabled. Allow cleanup to finish before changing exclusions again.
