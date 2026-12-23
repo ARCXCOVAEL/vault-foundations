@@ -2,7 +2,7 @@
 
 Early file filtering, responsive background work and optional folder-note navigation for your existing vault and native graph.
 
-Version 1.1.5. Published and maintained by ARCXCOVAEL LLC.
+Version 1.1.6. Published and maintained by ARCXCOVAEL LLC.
 
 Vault Foundations gives folders a place in your graph through small Markdown index notes that link to original documents. Create, edit, move and rename your documents normally. One local background worker keeps configured folder links current; it does not copy your original documents or replace the native graph.
 
@@ -46,14 +46,14 @@ Use the official authorized release assets. A Community listing is not required 
 
 For an authorized package: save your work, keep an ordinary vault backup and close the application normally. Put the package's `vault-foundations` folder in your vault's `.obsidian/plugins/` folder, reopen and enable **Vault Foundations** in Community Plugins. After first enabling it, save your work and restart Obsidian once before checking early filtering. Open its settings, choose exclusions deliberately and preview folder notes before enabling their upkeep. Generic defaults do not assume a Knowledge folder or any particular drive.
 
-Version 1.1.5 adds support for Obsidian 1.16.2 on Windows desktop and retains 1.14.4, 1.14.5, 1.15.0 and 1.15.1. In a standalone Free vault on Windows with Obsidian 1.15.1, clicking **Refresh** from a Markdown note restored a deliberately stale link without restarting. Unknown hosts deliberately refuse early unfiltered traversal until compatibility is checked. Android, macOS and Linux are not advertised as supported by version 1.1.5.
+Version 1.1.6 supports Obsidian 1.14.4, 1.14.5, 1.15.0, 1.15.1 and 1.16.2 on Windows desktop. In a standalone Free vault on Windows with Obsidian 1.15.1, clicking **Refresh** from a Markdown note restored a deliberately stale link without restarting. Unknown hosts deliberately refuse early unfiltered traversal until compatibility is checked. Android, macOS and Linux are not advertised as supported by version 1.1.6.
 
 ## Required disclosures
 
 - **Proprietary software:** the product's proprietary portions are licensed under the included agreement. Identified third-party components retain their own permissions and notices. Closed source does not make locally running JavaScript impossible to inspect or modify.
 - **Account and network:** an account and HTTPS checks are required for the trial and initial paid activation. Clerk handles sign-in. The licensing service on ARCXCOVAEL LLC's configured domain checks entitlement and stores account-linked license/trial/consent records. Passwords are not handled by the plugin or licensing service. No notes, vault names, paths, filenames, directory inventories or hardware identifiers are sent by this licensing flow.
 - **Offline use:** a signed trial proof works until its displayed check deadline, never past the original 30-day trial end. The trial end and current check deadline are shown in Licensing. The approved allowance is up to 24 hours after a successful signed check. Purchased 1.x proofs have no recurring renewal expiry. Reconnecting after losing a proof still needs account/service access.
-- **Outside-vault storage:** optional remembered connections use Windows-protected encrypted storage in the application's user-data profile, outside the vault. Apps running as the same Windows user are outside that protection boundary. No credential, password or signing key is written into your notes or ordinary plugin settings.
+- **Outside-vault storage:** optional remembered connections use Windows-protected encrypted storage in the application's user-data profile, outside the vault. Apps running as the same Windows user are outside that protection boundary. No credential, password or signing key is written into your notes or ordinary plugin settings. VF uses direct filesystem access to check paths before discovery, identify moved folders, monitor configuration and protect recovery copies. It lists vault files to keep navigation current.
 - **Local resource measurements:** CPU capacity, available memory and JavaScript heap headroom guide bounded local caches. These measurements stay local; they are not uploaded as plugin telemetry.
 
 [Full guide](GUIDE.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
